@@ -28,17 +28,17 @@ devtools::install_github("cefet-rj-dal/daltoolbox", force=TRUE, dependencies=FAL
 
 ## Examples
 
-Classification: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/classification](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/classification)
+Classification: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/classification](https://github.com/cefet-rj-dal/daltoolbox/tree/main/classification)
 
-Clustering: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/clustering](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/clustering)
+Clustering: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/clustering](https://github.com/cefet-rj-dal/daltoolbox/tree/main/clustering)
 
-Graphics: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/graphics](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/graphics)
+Graphics: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/graphics](https://github.com/cefet-rj-dal/daltoolbox/tree/main/graphics)
 
-Regression: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/regression](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/regression)
+Regression: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/regression](https://github.com/cefet-rj-dal/daltoolbox/tree/main/regression)
 
-Time series: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/timeseries](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/timeseries)
+Time series: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/timeseries](https://github.com/cefet-rj-dal/daltoolbox/tree/main/timeseries)
 
-Transformation: [https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/transformation](https://nbviewer.org/github/cefet-rj-dal/daltoolbox/tree/main/transformation)
+Transformation: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/transf](https://github.com/cefet-rj-dal/daltoolbox/tree/main/transf)
 
 ## Bugs and new features request
 <https://github.com/cefet-rj-dal/daltoolbox/issues>
