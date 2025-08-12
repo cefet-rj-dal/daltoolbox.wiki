@@ -63,7 +63,7 @@ test_eval <- evaluate(model, test_predictand, test_prediction, ref=2)
 print(test_eval$metrics)
 ```
 
-#Tuned Random Forest (Final Model)
+# Tuned Random Forest (Final Model)
 
 After several iterations, the best-performing model was a tuned Random Forest. Unlike KNN, this model included preprocessing, where we normalized the numerical columns using Daltoolbox:
 ```r
