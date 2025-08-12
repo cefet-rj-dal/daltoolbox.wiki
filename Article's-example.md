@@ -13,7 +13,7 @@ After creating the `rain` target variable, we selected the meteorological variab
 X <- df[, c("tmpf", "dwpf", "relh", "drct", "sknt", "skyc2")]
 
 # Response variable
-y <- df$chuva
+y <- df$rain
 
 # Remove rows with NA
 data <- na.omit(cbind(X, rain = y))
@@ -24,7 +24,7 @@ y <- data$rain
 We then combined the predictors (`X`) and the target (`y`) into a single data frame and defined the target variable levels:
 ```r
 # Combine X and y into a single data frame
-df_model <- cbind(X, chuva = y)
+df_model <- cbind(X, rain = y)
 
 # Define the levels of the target variable
 slevels <- levels(df_model$chuva)
