@@ -28,19 +28,16 @@ devtools::install_github("cefet-rj-dal/daltoolbox", force=TRUE, dependencies=FAL
 
 ## Examples
 
-Graphics: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/graphics](https://github.com/cefet-rj-dal/daltoolbox/tree/main/graphics)
+[Classification](https://github.com/cefet-rj-dal/daltoolbox/tree/main/examples/classification)
 
-Transformation: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/transf](https://github.com/cefet-rj-dal/daltoolbox/tree/main/transf)
+[Clustering](https://github.com/cefet-rj-dal/daltoolbox/tree/main/examples/clustering)
 
-Autoencoder: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/autoencoder](https://github.com/cefet-rj-dal/daltoolbox/tree/main/autoencoder)
+[Graphics](https://github.com/cefet-rj-dal/daltoolbox/tree/main/examples/graphics)
 
-Classification: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/classification](https://github.com/cefet-rj-dal/daltoolbox/tree/main/classification)
+[Regression](https://github.com/cefet-rj-dal/daltoolbox/tree/main/regression)
 
-Clustering: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/clustering](https://github.com/cefet-rj-dal/daltoolbox/tree/main/clustering)
+[Transformation](https://github.com/cefet-rj-dal/daltoolbox/tree/main/examples/transf)
 
-Regression: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/regression](https://github.com/cefet-rj-dal/daltoolbox/tree/main/regression)
-
-Time series: [https://github.com/cefet-rj-dal/daltoolbox/tree/main/timeseries](https://github.com/cefet-rj-dal/daltoolbox/tree/main/timeseries)
 
 ## Bugs and new features request
 <https://github.com/cefet-rj-dal/daltoolbox/issues>
